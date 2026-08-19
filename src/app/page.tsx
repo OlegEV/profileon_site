@@ -236,18 +236,6 @@ export default function Home() {
                   </svg>
                   <span className="font-semibold text-gray-900 group-hover:text-[#005BFF] transition-colors">OZON</span>
                 </a>
-                <a
-                  href="https://www.wildberries.ru/seller/250072565"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-gray-200 hover:border-[#7A0180] hover:shadow-lg transition-all group"
-                >
-                  <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" fill="#7A0180"/>
-                    <text x="12" y="16" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold">WB</text>
-                  </svg>
-                  <span className="font-semibold text-gray-900 group-hover:text-[#7A0180] transition-colors">Wildberries</span>
-                </a>
               </div>
             </div>
           </div>
